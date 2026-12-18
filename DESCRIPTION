@@ -1,6 +1,6 @@
 Package: ecmwfr
 Title: Interface to 'ECMWF' and 'CDS' Data Web Services
-Version: 2.0.3
+Version: 2.0.4
 Authors@R: c(person(
                family = "Hufkens",
                given = "Koen",
@@ -42,11 +42,12 @@ Suggests: rmarkdown, covr, xml2, testthat, terra, maps, ncdf4, knitr,
 VignetteBuilder: knitr
 Encoding: UTF-8
 NeedsCompilation: no
-Packaged: 2025-02-10 11:28:47 UTC; khufkens
-Author: Koen Hufkens [aut, cre, cph] (<https://orcid.org/0000-0002-5070-8109>),
-  Reto Stauffer [ctb] (<https://orcid.org/0000-0002-3798-5507>),
-  Elio Campitelli [ctb] (<https://orcid.org/0000-0002-7742-9230>),
+Packaged: 2026-12-18 10:27:14 UTC; khufkens
+Author: Koen Hufkens [aut, cre, cph] (ORCID:
+    <https://orcid.org/0000-0002-5070-8109>),
+  Reto Stauffer [ctb] (ORCID: <https://orcid.org/0000-0002-3798-5507>),
+  Elio Campitelli [ctb] (ORCID: <https://orcid.org/0000-0002-7742-9230>),
   BlueGreen Labs [fnd]
 Maintainer: Koen Hufkens <koen.hufkens@gmail.com>
 Repository: CRAN
-Date/Publication: 2025-02-10 12:00:02 UTC
+Date/Publication: 2026-12-18 22:40:21 UTC
